@@ -14,6 +14,6 @@ public class OpenApiConfig {
                 .info(new Info()
                         .title("API Gateway")
                         .version("1.0.0")
-                        .description("Aggregated API documentation"));
+                        .description("Aggregated API documentation for Authentication and Image Services"));
     }
 }
